@@ -1,0 +1,9 @@
+[submodule "components/ui_gc9a01"]
+	path = components/ui_gc9a01
+	url = https://github.com/linhlamcau2/ui_lvgl_gc9a01.git
+[submodule "components/RogoIotCore"]
+	path = components/RogoIotCore
+	url = https://github.com/linhlamcau2/Core_IOT_Rogo.git
+[submodule "components/rd"]
+	path = components/rd
+	url = https://github.com/R-ng-Dong/ble_mesh.git
